@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Thoughtful home and kitchen buying guides for readers in India, the United Kingdom, and the United States.">
+    <meta name="theme-color" content="#f5f2eb">
+    <title>Good Home Finds — practical picks for everyday living</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="announcement">A little more thoughtful. A little less clutter.</div>
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Good Home Finds home">
+        <span class="wordmark-mark" aria-hidden="true">g.</span>
+        <span>good home <span class="wordmark-light">finds</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#finds">The finds</a>
+        <a href="#guides">Buying guides</a>
+        <a href="#about">Our approach</a>
+      </nav>
+      <a class="header-cta" href="#finds">Explore picks <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A calmer kind of shopping guide</p>
+          <h1>Make room for<br><em>the good stuff.</em></h1>
+          <p class="hero-description">Useful home and kitchen guides for India, the United Kingdom, and the United States—chosen to make everyday routines feel a little easier.</p>
+          <a class="button button-dark" href="#finds">Find your next favorite <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="note-sparkle" aria-hidden="true">✳</span> Practical ideas for real-life homes</div>
+        </div>
+        <div class="hero-art" id="hero-carousel" data-slide="0" role="region" aria-roledescription="carousel" aria-label="Good Home Finds highlights">
+          <div class="sun-disc"></div>
+          <div class="art-window"><div class="window-pane"></div><div class="window-pane"></div></div>
+          <div class="art-shelf"></div>
+          <div class="art-vase"><span></span></div>
+          <div class="art-leaf leaf-one"></div><div class="art-leaf leaf-two"></div><div class="art-leaf leaf-three"></div>
+          <div class="art-bowl"><i></i><i></i><i></i></div>
+          <div class="art-counter"></div>
+          <span class="art-caption" id="slide-caption" aria-live="polite">A little everyday ease</span>
+          <span class="art-stamp">GOOD<br>THINGS<br>LIVE HERE</span>
+          <div class="carousel-controls" aria-label="Slideshow controls">
+            <button type="button" id="slide-prev" aria-label="Previous slide">←</button>
+            <span id="slide-count" aria-live="polite">01 / 03</span>
+            <button type="button" id="slide-next" aria-label="Next slide">→</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="What to expect">
+        <div><span class="trust-icon">✳</span><span>Useful over trendy</span></div>
+        <div><span class="trust-icon">⌂</span><span>Made for everyday living</span></div>
+        <div><span class="trust-icon">♡</span><span>Thoughtful, not overwhelming</span></div>
+      </section>
+
+      <section class="finds-section section-wrap" id="finds">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The guide shelf</p>
+            <h2>Small upgrades,<br><em>better days.</em></h2>
+          </div>
+          <p class="section-intro">Practical checklists to help you compare everyday home and kitchen essentials. Open the buying notes, then browse by category or search.</p>
+        </div>
+        <div class="filters">
+          <div class="filter-tabs" role="group" aria-label="Filter finds by category">
+            <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All finds</button>
+            <button class="filter-button" type="button" data-filter="kitchen" aria-pressed="false">Kitchen</button>
+            <button class="filter-button" type="button" data-filter="storage" aria-pressed="false">Storage</button>
+            <button class="filter-button" type="button" data-filter="cleaning" aria-pressed="false">Cleaning</button>
+            <button class="filter-button" type="button" data-filter="lighting" aria-pressed="false">Lighting</button>
+          </div>
+          <div class="filter-tools">
+            <label class="market-control">
+              <span>Shopping for</span>
+              <select id="market-select" aria-label="Choose your shopping market">
+                <option value="IN">India</option>
+                <option value="UK">United Kingdom</option>
+                <option value="US">United States</option>
+              </select>
+            </label>
+            <label class="search-box">
+              <span class="sr-only">Search finds</span>
+              <span aria-hidden="true">⌕</span>
+              <input id="find-search" type="search" placeholder="Search finds" autocomplete="off">
+            </label>
+          </div>
+        </div>
+        <p class="market-status" id="market-status" aria-live="polite"></p>
+        <p class="results-count" id="results-count" aria-live="polite"></p>
+        <div class="product-grid" id="product-grid"></div>
+        <p class="empty-state" id="empty-state" hidden>No finds match that search. Try another word or category.</p>
+      </section>
+
+      <section class="guide-section" id="guides">
+        <div class="guide-inner">
+          <div class="guide-art" aria-hidden="true">
+            <div class="guide-circle"></div><div class="guide-plant"></div>
+            <div class="guide-book"><span></span><span></span><span></span></div>
+            <div class="guide-sun"></div>
+          </div>
+          <div class="guide-copy">
+            <p class="eyebrow">Before you buy</p>
+            <h2>Good choices start<br>with <em>good questions.</em></h2>
+            <p>Our guides are designed to help you compare what matters: how you’ll use it, what to look for, and when a simpler option may be enough.</p>
+            <a class="text-link" href="#about">See how we choose <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="video-section section-wrap" aria-labelledby="video-heading">
+        <div class="video-copy">
+          <p class="eyebrow">Watch & learn</p>
+          <h2 id="video-heading">A closer look,<br><em>when you need it.</em></h2>
+          <p>Short, useful walkthroughs can make it easier to compare features and see how a product works. We’ll add original videos here as they’re ready.</p>
+        </div>
+        <div class="video-frame">
+          <canvas id="video-canvas" width="960" height="540" hidden aria-hidden="true"></canvas>
+          <video id="feature-video" controls preload="metadata" playsinline hidden>
+            Your browser does not support embedded video.
+          </video>
+          <div class="video-placeholder" id="video-placeholder">
+            <span class="video-play" aria-hidden="true">▶</span>
+            <p class="video-placeholder-title">A little home inspiration</p>
+            <p class="video-placeholder-copy">Create a short original animated intro right here—no borrowed footage or extra downloads needed.</p>
+            <button class="video-generate" id="generate-video" type="button">Create &amp; play the video <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="video-status" id="video-status" aria-live="polite"></p>
+          <span class="video-label">GOOD HOME / VIDEO NOTES</span>
+        </div>
+        <a class="video-download" id="download-video" href="#" download="good-home-finds-intro.webm" hidden>Download this video</a>
+      </section>
+
+      <section class="about-section section-wrap" id="about">
+        <p class="eyebrow">A note from us</p>
+        <h2>Thoughtful picks.<br><em>Clear recommendations.</em></h2>
+        <p class="about-copy">We’re building a practical guide to the things that make home feel more like yours. We aim to explain what each item is for and who might find it useful—without pretending one product is right for everyone. The site is set up for readers in India, the United Kingdom, and the United States.</p>
+        <p class="disclosure"><strong>Affiliate disclosure:</strong> Some links on this site may be affiliate links. If you buy through one, we may earn a commission at no extra cost to you. We’ll clearly identify affiliate links and only publish product recommendations after adding and reviewing the actual products.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#"><span class="wordmark-mark" aria-hidden="true">g.</span><span>good home <span class="wordmark-light">finds</span></span></a>
+      <p>Find the useful. Keep what you love.</p>
+      <span class="copyright">© <span id="year"></span> Good Home Finds</span>
+    </footer>
+  </body>
+</html>

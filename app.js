@@ -7,8 +7,8 @@ const finds = [
     symbol: "01",
     description: "What to look for in reusable containers that make leftovers easier to see, stack, and use.",
     guide: "Start with the portions you store most often and measure the shelf or lunch bag where the containers will live. Compare shape, stackability, lid replacements, and the maker's instructions for freezer, microwave, and dishwasher use. A matching set is not automatically better if several sizes will go unused.",
-    candidates: { IN: "Borosil glass storage containers", UK: "Pyrex Cook & Store", US: "Pyrex Simply Store glass containers" },
-    links: { IN: "", UK: "", US: "" }
+    candidates: { IN: "Nestasia Groovo glass containers (set of 6)", UK: "Pyrex Cook & Store", US: "Pyrex Simply Store glass containers" },
+    links: { IN: "https://amzn.to/3WPswuG", UK: "", US: "" }
   },
   {
     name: "A useful everyday kettle",

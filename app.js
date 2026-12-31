@@ -18,8 +18,8 @@ const finds = [
     symbol: "02",
     description: "A simple checklist for choosing a kettle that fits your counter, routine, and cup of tea.",
     guide: "Choose capacity based on how many cups you usually make, then check fill markings, handle comfort, cord storage, cleaning access, and the return policy. Read the manufacturer details for shut-off and care features. Electrical products differ by market: verify the exact local voltage, plug, and warranty before buying.",
-    candidates: { IN: "Prestige PKOSS electric kettle", UK: "Russell Hobbs Inspire kettle", US: "Hamilton Beach 1.7 L electric kettle" },
-    links: { IN: "", UK: "", US: "" }
+    candidates: { IN: "Milton Neo Cool Touch Electric Kettle (1.5 L)", UK: "Russell Hobbs Inspire kettle", US: "Hamilton Beach 1.7 L electric kettle" },
+    links: { IN: "https://link.amazon/B0iUA0Gsd", UK: "", US: "" }
   },
   {
     name: "The just-right desk lamp",

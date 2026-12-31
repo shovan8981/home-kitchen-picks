@@ -62,8 +62,8 @@ const finds = [
     symbol: "06",
     description: "What to measure and consider before adding organizers to a busy kitchen drawer.",
     guide: "Measure the drawer's interior width, depth, and usable height, including around any rails or hardware. Decide which tools need a home before choosing fixed or adjustable compartments. Removable pieces are easier to clean, while a non-slip base may help keep an organizer in place.",
-    candidates: { IN: "IKEA UPPDATERA drawer organizer", UK: "IKEA UPPDATERA drawer organizer", US: "IKEA UPPDATERA drawer organizer" },
-    links: { IN: "", UK: "", US: "" }
+    candidates: { IN: "Expandable cutlery drawer organizer (adjustable, black)", UK: "IKEA UPPDATERA drawer organizer", US: "IKEA UPPDATERA drawer organizer" },
+    links: { IN: "https://link.amazon/B06fdFFEb", UK: "", US: "" }
   },
   {
     name: "A countertop compost caddy",

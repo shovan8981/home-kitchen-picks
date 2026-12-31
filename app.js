@@ -29,8 +29,8 @@ const finds = [
     symbol: "03",
     description: "A practical guide to warm, comfortable task lighting for a reading nook or work corner.",
     guide: "Measure the desk or side table and decide whether you need a focused beam, adjustable arm, or softer room light. Check whether the bulb is replaceable, what dimming controls are included, and whether the light can be positioned without shining into your eyes. Confirm local voltage, plug type, and bulb compatibility.",
-    candidates: { IN: "IKEA TERTIAL work lamp", UK: "IKEA TERTIAL work lamp", US: "IKEA TERTIAL work lamp" },
-    links: { IN: "", UK: "", US: "" }
+    candidates: { IN: "WEIRD WOLF rechargeable LED desk lamp with pen holder", UK: "IKEA TERTIAL work lamp", US: "IKEA TERTIAL work lamp" },
+    links: { IN: "https://link.amazon/B0gnnppj0", UK: "", US: "" }
   },
   {
     name: "A pan worth reaching for",

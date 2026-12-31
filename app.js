@@ -40,8 +40,8 @@ const finds = [
     symbol: "04",
     description: "Compare size, materials, care, and cooktop compatibility before choosing a daily pan.",
     guide: "Match the pan diameter to your usual portions and the burners you actually use. Check cooktop compatibility, handle comfort, weight, cleaning instructions, and whether the maker recommends particular utensils. A premium coating or material is not a substitute for care instructions that fit your routine.",
-    candidates: { IN: "Hawkins Futura nonstick frying pan", UK: "Tefal Easy Cook & Clean frying pan", US: "Lodge 10.25-inch cast-iron skillet" },
-    links: { IN: "", UK: "", US: "" }
+    candidates: { IN: "Prestige Non-Stick Fry Pan (20 cm, gas & induction compatible)", UK: "Tefal Easy Cook & Clean frying pan", US: "Lodge 10.25-inch cast-iron skillet" },
+    links: { IN: "https://link.amazon/B0fDUtPeo", UK: "", US: "" }
   },
   {
     name: "A softer start to laundry",

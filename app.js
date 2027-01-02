@@ -322,3 +322,35 @@ function createIntroVideo() {
 }
 
 videoButton.addEventListener("click", createIntroVideo);
+
+const sharePageButton = document.querySelector("#share-page");
+const copyPageButton = document.querySelector("#copy-page");
+const shareStatus = document.querySelector("#share-status");
+
+async function copyShareLink() {
+  try {
+    await navigator.clipboard.writeText(window.location.href);
+    shareStatus.textContent = "Link copied.";
+  } catch {
+    shareStatus.textContent = "Copy the address from your browser.";
+  }
+}
+
+sharePageButton.addEventListener("click", async () => {
+  if (navigator.share) {
+    try {
+      await navigator.share({
+        title: document.title,
+        text: "Thoughtful home and kitchen buying guides.",
+        url: window.location.href
+      });
+      shareStatus.textContent = "Shared.";
+      return;
+    } catch (error) {
+      if (error.name === "AbortError") return;
+    }
+  }
+  await copyShareLink();
+});
+
+copyPageButton.addEventListener("click", copyShareLink);

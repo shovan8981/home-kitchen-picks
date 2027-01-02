@@ -163,6 +163,10 @@ h2 { font-size: clamp(36px, 4vw, 48px); line-height: 1.13; }
 .about-copy { max-width: 530px; margin: 20px auto 29px; color: #75796f; font-size: 11px; line-height: 1.9; }
 .disclosure { max-width: 650px; margin: auto; padding: 15px 19px; border: 1px solid #e1dfd4; color: #777a71; font-size: 9px; line-height: 1.8; text-align: left; }
 .disclosure strong { color: var(--ink); }
+.share-tools { min-height: 42px; display: flex; align-items: center; justify-content: center; gap: 8px; margin: 18px auto 0; color: #777a71; font-size: 9px; }
+.share-tools button { padding: 8px 11px; border: 1px solid #bdc5b7; border-radius: 2px; background: var(--white); color: var(--green); cursor: pointer; font-size: 9px; font-weight: 700; }
+.share-tools button:hover { border-color: var(--green); background: #edf1e9; }
+.share-status { min-width: 70px; text-align: left; }
 .site-footer { min-height: 90px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 7.1%; border-top: 1px solid var(--line); }
 .footer-wordmark { font-size: 14px; }
 .footer-wordmark .wordmark-mark { width: 24px; height: 24px; font-size: 15px; }

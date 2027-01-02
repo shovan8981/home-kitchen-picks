@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shovan8981.github.io/home-kitchen-picks/sitemap.xml
